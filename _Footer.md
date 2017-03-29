@@ -1,0 +1,1 @@
+(C)2017 Tritonic Inc. Sva prava zadržana. Dizajn, arhitektura HTML-a, i ostali originalni sadržaj je intelektualno vlasništvo  kompanije Tritonic Inc. 
